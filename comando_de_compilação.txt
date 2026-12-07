@@ -1,0 +1,10 @@
+Linux: gcc main.c grafo.c grafo_lista.c fila.c lista_circular.c hash.c lista.c rota.c -o main && ./main < (Arquivo de entrada).txt
+
+Windows 
+primeiro, compilar: 
+
+gcc main.c grafo.c grafo_lista.c fila.c lista_circular.c hash.c lista.c rota.c -o main
+
+segundo, executar com txt de entrada: 
+
+Get-Content (Arquivo de entrada).txt | .\main.exe

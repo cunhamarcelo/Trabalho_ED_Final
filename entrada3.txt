@@ -1,0 +1,40 @@
+CIDADE Aracaju
+CIDADE Maceio
+CIDADE Joao_Pessoa
+CIDADE Teresina
+CIDADE Sao_Luis
+CIDADE Palmas
+CIDADE Goiania
+CIDADE Brasilia
+CIDADE Cuiaba
+CIDADE Campo_Grande
+CIDADE Curitiba
+CIDADE Florianopolis
+ESTRADA Aracaju Maceio 290
+ESTRADA Maceio Joao_Pessoa 260
+ESTRADA Aracaju Joao_Pessoa 600
+ESTRADA Joao_Pessoa Teresina 1000
+ESTRADA Teresina Sao_Luis 450
+ESTRADA Maceio Sao_Luis 1700
+ESTRADA Goiania Brasilia 210
+ESTRADA Brasilia Palmas 970
+ESTRADA Goiania Palmas 870
+ESTRADA Goiania Cuiaba 930
+ESTRADA Cuiaba Campo_Grande 700
+ESTRADA Brasilia Campo_Grande 1130
+ESTRADA Curitiba Florianopolis 300
+HASH Aracaju
+HASH Teresina
+VIZINHOS Brasilia
+VIZINHOS Curitiba
+ROTA Aracaju Joao_Pessoa
+ROTA Aracaju Sao_Luis
+ROTA Sao_Luis Aracaju
+ROTA Palmas Campo_Grande
+ROTA Cuiaba Palmas
+ROTA Aracaju Curitiba
+ALCANCE Curitiba
+ALCANCE Goiania
+ALCANCE Aracaju
+REGIOES
+FIM

@@ -1,0 +1,30 @@
+CIDADE Recife
+CIDADE Olinda
+CIDADE Recife
+CIDADE Natal
+CIDADE Fortaleza
+CIDADE Belem
+CIDADE Salvador
+ESTRADA Recife Olinda 10
+ESTRADA Recife Natal 300
+ESTRADA Natal Fortaleza 540
+ESTRADA Recife Manaus 50
+ESTRADA Manaus Recife 50
+ESTRADA Recife Recife 5
+ESTRADA Recife Natal 280
+HASH Recife
+HASH Manaus
+VIZINHOS Recife
+VIZINHOS Belem
+VIZINHOS Manaus
+ROTA Olinda Fortaleza
+ROTA Recife Recife
+ROTA Belem Recife
+ROTA Recife Manaus
+ROTA Manaus Recife
+ALCANCE Belem
+ALCANCE Fortaleza
+ALCANCE Manaus
+REGIOES
+FIM
+CIDADE Ignorada_apos_FIM
